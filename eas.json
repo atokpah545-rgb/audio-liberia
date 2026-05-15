@@ -1,0 +1,62 @@
+{
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://iihlmqfgdfvvpxmwcwbz.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpaGxtcWZnZGZ2dnB4bXdjd2J6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg2MTczMzIsImV4cCI6MjA5NDE5MzMzMn0.DZbecgEhe4maueE-ucoNnDm04Xux5aherigjcnhml8A"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://iihlmqfgdfvvpxmwcwbz.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpaGxtcWZnZGZ2dnB4bXdjd2J6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg2MTczMzIsImV4cCI6MjA5NDE5MzMzMn0.DZbecgEhe4maueE-ucoNnDm04Xux5aherigjcnhml8A"
+      }
+    },
+    "production": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "ios": {
+        "buildConfiguration": "Release"
+      },
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://iihlmqfgdfvvpxmwcwbz.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpaGxtcWZnZGZ2dnB4bXdjd2J6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg2MTczMzIsImV4cCI6MjA5NDE5MzMzMn0.DZbecgEhe4maueE-ucoNnDm04Xux5aherigjcnhml8A"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "REPLACE_WITH_YOUR_APPLE_ID",
+        "ascAppId": "REPLACE_WITH_APP_STORE_CONNECT_APP_ID",
+        "appleTeamId": "REPLACE_WITH_APPLE_TEAM_ID"
+      },
+      "android": {
+        "serviceAccountKeyPath": "./google-play-service-account.json",
+        "track": "internal"
+      }
+    }
+  }
+}
